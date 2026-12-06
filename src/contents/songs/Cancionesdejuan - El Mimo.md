@@ -14,7 +14,7 @@ url: https://cancionesdejuan.com
 youtube: LYjNJ4lLfrw
 ---
 
-(C#sus2  Asus2)
+(C#sus2  C#m7  C#sus2  C#9)  (Amaj9  Asus2  Amaj9  Asus2)
 
 No veas el miedo que me da - no quiero -
 despertar dentro de cinco años
@@ -48,3 +48,10 @@ Se miran...
 Descansa Alicia abrazada...
 Descansa el mimo también...
 
+## Chords
+C#sus2: 446644
+C#m7: 446600
+C#9: 446647
+Amaj9: 002204
+Asus2: 002200
+Asus2: 002205
