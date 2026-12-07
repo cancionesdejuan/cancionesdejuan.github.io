@@ -2,7 +2,7 @@
 album: TBC
 artist: cancionesdejuan
 author: cancionesdejuan
-bpm: unknown
+bpm: 200
 duration: 4:16
 isrc: TBC
 lang: Español
@@ -14,7 +14,7 @@ url: https://cancionesdejuan.com
 youtube: LYjNJ4lLfrw
 ---
 
-(C#sus2  C#m7  C#sus2  C#9)  (Amaj9  Asus2  Amaj9  Asus2)
+(C#sus2  C#m7  C#sus2  C#9)  (Amaj9  Asus2  Amaj9  Asus2')
 
 No veas el miedo que me da - no quiero -
 despertar dentro de cinco años
@@ -54,4 +54,4 @@ C#m7: 446600
 C#9: 446647
 Amaj9: 002204
 Asus2: 002200
-Asus2: 002205
+Asus2': 002205
