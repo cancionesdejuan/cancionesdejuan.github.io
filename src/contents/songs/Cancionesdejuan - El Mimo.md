@@ -38,6 +38,9 @@ y nos dejase vivir tranquilos;
 y que nadie tuviera que seguir
 los consejos de la soledad
 
+(Emaj7/B  Emaj7/B_E5/B  A  A)  (Emaj7/B  Emaj7/B_E5/B  A  A)
+(Emaj7/B  Emaj7/B_E5/B  A  A)  (Emaj7/B  Emaj7/B_E5/B  A  A)
+
 Cada mañana suena el despertador
  - cortando el último sueño -
 ¿vaso vacío o medio lleno de dolor?
@@ -62,3 +65,6 @@ C#9: 446647
 Amaj9: 002204
 Asus2: 002200
 Asus2': 002205
+Emaj7/B: x2244x
+E5/B: x2245x
+A: x0222x
