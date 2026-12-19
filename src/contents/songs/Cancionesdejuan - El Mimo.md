@@ -16,19 +16,26 @@ youtube: LYjNJ4lLfrw
 
 (C#sus2  C#m7  C#sus2  C#9)  (Amaj9  Asus2  Amaj9  Asus2')
 
+(C#sus2  C#m7  C#sus2  C#m7)  (Amaj9  Asus2  Amaj9  Asus2')
 No veas el miedo que me da - no quiero -
+(C#sus2  C#m7  C#sus2  C#9)  (Amaj9  Asus2  Amaj9  Asus2')
 despertar dentro de cinco años
 con quince años más - ni nunca -
+(C#sus2  C#m7  C#sus2  C#m7)  (Amaj9  Asus2  Amaj9  Asus2')
 haber visto su boca sin pintalabios
 
+(C#sus2  C#m7  C#sus2  C#9)  (Amaj9  Asus2  Amaj9  Asus2')
 Ojalá que yo pudiera
 besarte sin que fuera con mi cuerpo
+(C#sus2  C#m7  C#sus2  C#9)  (Amaj9  Asus2  Amaj9  Asus2')
 Y ojalá que la vida fuera
 sólo una tipa que nos presentó,
+(C#sus2  C#m7  C#sus2  C#9)  (Amaj9  Asus2  Amaj9  Asus2')
 que la muerte se llevara
 nada más que a la vejez
 y nos dejase vivir tranquilos;
-que nadie tuviera que seguir
+(C#sus2  C#m7  C#sus2  C#9)  (Amaj9  Asus2  Amaj9  Asus2')
+y que nadie tuviera que seguir
 los consejos de la soledad
 
 Cada mañana suena el despertador
